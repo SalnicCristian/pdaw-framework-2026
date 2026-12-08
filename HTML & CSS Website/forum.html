@@ -1,0 +1,185 @@
+<!DOCTYPE HTML>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forum - EngineSoft.com</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+        <symbol id="thumb" viewBox="0 0 24 24">
+            <path
+                d="M1 21h4V9H1v12zm22-11c0-1.1-.9-2-2-2h-6.31l.95-4.57.03-.32c0-.41-.17-.79-.44-1.06L14.17 1 7.59 7.59C7.22 7.95 7 8.45 7 9v10c0 1.1.9 2 2 2h9c.83 0 1.54-.5 1.84-1.22l3.02-7.05c.09-.23.14-.47.14-.73v-2z" />
+        </symbol>
+    </svg>
+
+    <header>
+        <nav>
+            <a href="index.html"><img src="images/EngineSoft.png" alt="Enginesoft Logo"></a>
+
+            <div class="navigation_bar">
+                <ul>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="forum.html" class="active">Forum</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="search_box">
+                <form class="search_bar"><input placeholder="Search..."></form>
+                <button class="search_button"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                        viewBox="0 0 24 24">
+                        <path
+                            d="M21.172 24l-7.387-7.387c-1.388.874-3.024 1.387-4.785 1.387-4.971 0-9-4.029-9-9s4.029-9 9-9 9 4.029 9 9c0 1.761-.514 3.398-1.387 4.785l7.387 7.387-2.828 2.828zm-12.172-8c3.859 0 7-3.14 7-7s-3.141-7-7-7-7 3.14-7 7 3.141 7 7 7z" />
+                    </svg></button>
+            </div>
+
+            <div class="navigation_icons">
+                <ul>
+                    <li>
+                        <a href="#">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                                <path
+                                    d="M12 22c1.1 0 2-.9 2-2h-4c0 1.1.89 2 2 2zm6-6v-5c0-3.07-1.64-5.64-4.5-6.32V4c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v.68C7.63 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2z" />
+                            </svg>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                                <path
+                                    d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z" />
+                            </svg>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="forum">
+            <p class="section_titles">Forum</p>
+            <p class="section_text">Ask questions and see what other developers use.</p>
+
+            <div class="forum_layout">
+                <div class="forum_list">
+                    <div class="forum_head">
+                        <span>Title</span>
+                        <span>User</span>
+                        <span>Time</span>
+                        <span>Like</span>
+                        <span>Dislike</span>
+                    </div>
+                    <a class="thread" href="#">
+                        <span class="thread_title">Unity or Godot for a first 2D game?</span>
+                        <span class="thread_user">alex_dev</span>
+                        <span class="thread_time">2 hours ago</span>
+                        <span class="vote"><svg class="icon"><use href="#thumb" /></svg>24</span>
+                        <span class="vote"><svg class="icon down"><use href="#thumb" /></svg>3</span>
+                    </a>
+                    <a class="thread" href="#">
+                        <span class="thread_title">How do I start learning C++ for Unreal?</span>
+                        <span class="thread_user">mira.codes</span>
+                        <span class="thread_time">5 hours ago</span>
+                        <span class="vote"><svg class="icon"><use href="#thumb" /></svg>18</span>
+                        <span class="vote"><svg class="icon down"><use href="#thumb" /></svg>1</span>
+                    </a>
+                    <a class="thread" href="#">
+                        <span class="thread_title">Best free asset packs for beginners</span>
+                        <span class="thread_user">pixelnoah</span>
+                        <span class="thread_time">Yesterday</span>
+                        <span class="vote"><svg class="icon"><use href="#thumb" /></svg>41</span>
+                        <span class="vote"><svg class="icon down"><use href="#thumb" /></svg>2</span>
+                    </a>
+                    <a class="thread" href="#">
+                        <span class="thread_title">GameMaker vs Godot for pixel art games</span>
+                        <span class="thread_user">retro_ana</span>
+                        <span class="thread_time">Yesterday</span>
+                        <span class="vote"><svg class="icon"><use href="#thumb" /></svg>15</span>
+                        <span class="vote"><svg class="icon down"><use href="#thumb" /></svg>4</span>
+                    </a>
+                    <a class="thread" href="#">
+                        <span class="thread_title">Why is my Unity build so large?</span>
+                        <span class="thread_user">darius_m</span>
+                        <span class="thread_time">2 days ago</span>
+                        <span class="vote"><svg class="icon"><use href="#thumb" /></svg>9</span>
+                        <span class="vote"><svg class="icon down"><use href="#thumb" /></svg>0</span>
+                    </a>
+                    <a class="thread" href="#">
+                        <span class="thread_title">Share your first finished game</span>
+                        <span class="thread_user">gamer_ion</span>
+                        <span class="thread_time">3 days ago</span>
+                        <span class="vote"><svg class="icon"><use href="#thumb" /></svg>52</span>
+                        <span class="vote"><svg class="icon down"><use href="#thumb" /></svg>1</span>
+                    </a>
+                    <a class="thread" href="#">
+                        <span class="thread_title">Is Blueprints enough or should I learn C++?</span>
+                        <span class="thread_user">lucas_b</span>
+                        <span class="thread_time">4 days ago</span>
+                        <span class="vote"><svg class="icon"><use href="#thumb" /></svg>12</span>
+                        <span class="vote"><svg class="icon down"><use href="#thumb" /></svg>5</span>
+                    </a>
+                    <a class="thread" href="#">
+                        <span class="thread_title">Simple game ideas for a weekend project</span>
+                        <span class="thread_user">sasha_07</span>
+                        <span class="thread_time">1 week ago</span>
+                        <span class="vote"><svg class="icon"><use href="#thumb" /></svg>33</span>
+                        <span class="vote"><svg class="icon down"><use href="#thumb" /></svg>2</span>
+                    </a>
+                </div>
+
+                <aside class="popular">
+                    <p class="popular_title">Popular topics</p>
+                    <ul>
+                        <li><a href="#">Unity vs Godot</a><span>128 posts</span></li>
+                        <li><a href="#">Learning C++</a><span>96 posts</span></li>
+                        <li><a href="#">Free assets</a><span>74 posts</span></li>
+                        <li><a href="#">Pixel art tools</a><span>61 posts</span></li>
+                        <li><a href="#">Beginner projects</a><span>58 posts</span></li>
+                    </ul>
+                </aside>
+            </div>
+        </section>
+
+        <section id="rules">
+            <p class="section_titles">Forum rules</p>
+            <div class="why_row">
+                <div class="why_item">
+                    <p class="why_title">Be respectful</p>
+                    <p>Treat everyone kindly. Disagree with ideas, not with people.</p>
+                </div>
+                <div class="why_item">
+                    <p class="why_title">Stay on topic</p>
+                    <p>Post in the right topic and use a clear title so others can find your question.</p>
+                </div>
+                <div class="why_item">
+                    <p class="why_title">No spam</p>
+                    <p>No ads, repeated posts or unrelated links. Search before you ask.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer_top">
+            <a href="index.html"><img src="images/EngineSoft.png" alt="Enginesoft Logo"></a>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="forum.html">Forum</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </div>
+        <p class="copyright">&copy; 2026 EngineSoft.com. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>
